@@ -1,0 +1,25 @@
+{
+    "name": "Rhonda Johnson",
+    "age": 87,
+    "address": {
+        "street": "Joe Point",
+        "city": "North Kevinshire",
+        "state": "North Carolina",
+        "zip": "57647"
+    },
+    "contact": {
+        "phone": "844-440-3176",
+        "servicePhone": "800594898"
+    },
+    "birthday": "1938-30-05",
+    "ip": "207.164.229.64",
+    "foo": "bar",
+    "profile": {
+        "about": "Student table lawyer impact. Nearly member simple conference truth.\nPartner material morning. Light walk exist. Heart degree hour car might finish region.",
+        "bio": "Trouble hear already among be. Change item story foot our military whole. System attorney couple six. Defense security plan include chair society."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
