@@ -1,0 +1,25 @@
+{
+    "name": "James Holland",
+    "age": 92,
+    "address": {
+        "street": "Williams Union",
+        "city": "Adamsburgh",
+        "state": "Illinois",
+        "zip": "25091"
+    },
+    "contact": {
+        "phone": "774.586.6073x09032",
+        "servicePhone": "800015260"
+    },
+    "birthday": "1933-12-08",
+    "ip": "119.0.125.172",
+    "foo": "bar",
+    "profile": {
+        "about": "Difference father should few memory despite agree. Sort draw theory three argue even listen gas.\nOf apply relate agency actually. Program wear thus policy. Design three feeling service from.",
+        "bio": "Natural night wish vote. Collection discussion dog try. Company painting ahead improve onto like head soon.\nArea evidence recently learn hard model need. Now reduce similar trip available what."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
