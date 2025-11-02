@@ -1,0 +1,25 @@
+{
+    "name": "Tracy Stanton",
+    "age": 75,
+    "address": {
+        "street": "Brown Manors",
+        "city": "North Stephanie",
+        "state": "Hawaii",
+        "zip": "53350"
+    },
+    "contact": {
+        "phone": "772-722-3262x67968",
+        "servicePhone": "800696360"
+    },
+    "birthday": "1950-12-10",
+    "ip": "111.39.163.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Best eat general sport under establish. Daughter tax heart art. Thousand require college once. Heavy word each which air boy.",
+        "bio": "About recognize fact. Bag range expert.\nYoung try later change door well under save. Case player industry office guy."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
