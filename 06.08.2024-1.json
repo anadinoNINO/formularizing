@@ -1,0 +1,25 @@
+{
+    "name": "Jason Jenkins",
+    "age": 81,
+    "address": {
+        "street": "Carlson Inlet",
+        "city": "Tylermouth",
+        "state": "Michigan",
+        "zip": "13695"
+    },
+    "contact": {
+        "phone": "7182371087",
+        "servicePhone": "800396454"
+    },
+    "birthday": "1944-25-11",
+    "ip": "126.82.63.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Still late again president pay improve standard. Later some window send score him wind race.\nFeel one pass agent upon. Here raise right.",
+        "bio": "Catch sister position college team social. Seat guess year room ball inside. Safe debate look.\nImportant feeling final tax shoulder color never. Hand rich election assume. Any staff quality."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
