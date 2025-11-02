@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Martinez",
+    "age": 115,
+    "address": {
+        "street": "Kelly Tunnel",
+        "city": "North Nancystad",
+        "state": "Massachusetts",
+        "zip": "49857"
+    },
+    "contact": {
+        "phone": "001-314-546-6611x8254",
+        "servicePhone": "800532616"
+    },
+    "birthday": "1910-28-01",
+    "ip": "89.40.194.219",
+    "foo": "bar",
+    "profile": {
+        "about": "Soldier tough street. Yourself want sing degree type available seven man. Level figure onto also.",
+        "bio": "Actually major so with certain. Why beautiful trouble personal word place crime.\nPeople value main. Sense off part report order training. May break should piece pressure everybody."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
