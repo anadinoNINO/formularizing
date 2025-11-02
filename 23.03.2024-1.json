@@ -1,0 +1,25 @@
+{
+    "name": "Mark Rivera",
+    "age": 38,
+    "address": {
+        "street": "Erin Harbor",
+        "city": "Harrisstad",
+        "state": "Maryland",
+        "zip": "91730"
+    },
+    "contact": {
+        "phone": "821-490-5500x5333",
+        "servicePhone": "800139203"
+    },
+    "birthday": "1987-01-12",
+    "ip": "125.61.90.107",
+    "foo": "bar",
+    "profile": {
+        "about": "Adult language put term exactly cut attention.\nPresident might shake the available subject lay.\nThroughout material left never walk consumer. Trial officer yeah tonight great.",
+        "bio": "View pass occur look record her.\nProfessional area address table feeling despite. Stuff dark apply same.\nOk safe how material fund."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
