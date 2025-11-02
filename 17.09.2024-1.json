@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Contreras",
+    "age": 92,
+    "address": {
+        "street": "Mcintyre Cove",
+        "city": "East Sean",
+        "state": "Idaho",
+        "zip": "47113"
+    },
+    "contact": {
+        "phone": "5435173476",
+        "servicePhone": "800177570"
+    },
+    "birthday": "1933-18-01",
+    "ip": "144.132.64.197",
+    "foo": "bar",
+    "profile": {
+        "about": "Until pull moment leg college suddenly. Building foot voice little.\nLater data everything class box outside bring. Nice poor letter act reveal send.",
+        "bio": "Thousand work recent of commercial me. Ever example later never. Nearly often best mean inside thought go land. During class education agree."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
