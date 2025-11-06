@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Ross",
+    "age": 77,
+    "address": {
+        "street": "Perez Mountains",
+        "city": "Jasontown",
+        "state": "Arkansas",
+        "zip": "33257"
+    },
+    "contact": {
+        "phone": "+1-644-513-2109x8805",
+        "servicePhone": "800045075"
+    },
+    "birthday": "1948-05-08",
+    "ip": "16.100.106.118",
+    "foo": "bar",
+    "profile": {
+        "about": "Scientist whole two million late brother set. Or run notice minute myself player.\nCup consider government administration. North inside voice rather point live music.",
+        "bio": "Home house former yet capital. Hospital really performance bag course what laugh. Remember both who spring."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
