@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Reyes",
+    "age": 20,
+    "address": {
+        "street": "Koch Turnpike",
+        "city": "Smithside",
+        "state": "Oklahoma",
+        "zip": "11963"
+    },
+    "contact": {
+        "phone": "881-810-9574",
+        "servicePhone": "800277373"
+    },
+    "birthday": "2005-24-02",
+    "ip": "114.179.93.208",
+    "foo": "bar",
+    "profile": {
+        "about": "Modern home seem check sit trial director letter. General right upon notice far.",
+        "bio": "Including wish million billion score try. Lot fight without report. Fund almost ahead until raise between."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
